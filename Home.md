@@ -1,7 +1,8 @@
 # Nomad.Fi
 ## **버려지는 개발 프로젝트, 포트폴리오의 재변신! 노마드 개발자들, 창업자들 모여라!** <br>
 
-- 포트폴리오NFT화 하여 "Proof of Value"를 증명하고, 거래로 유동성을 일으켜 고가치를 창출하는 플랫폼. (클라우드 펀딩(Crowdfunding)플랫폼)
+- 포트폴리오NFT화 하여 "Proof of Value"를 증명하고, 거래로 유동성을 일으켜 고가치를 창출하는 플랫폼. 
+<br> (클라우드 펀딩(Crowdfunding)플랫폼)
 
 - 고가치 포트폴리오(High-Value)로 재빌딩해 기업화시켜 사회적 가치(Impact Profit Social) 창출 가능.
 
