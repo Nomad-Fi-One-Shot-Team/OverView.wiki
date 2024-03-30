@@ -3,7 +3,7 @@
 
 - 포트폴리오NFT화 하여 "Proof of Value"를 증명하고, 클라우드 펀딩(Crowdfunding)받는 플랫폼.
 
-- 고가치 프로젝트(High-Value)로 재빌딩해 사회적 가치(Social)를 창출가능하다.
+- 고가치 프로젝트(High-Value)로 재빌딩해 사회적 가치(Impact Profit Social) 창출 가능.
 
 - 선순환 생태계를 만드는 'Portfolio Defi platform'
 
