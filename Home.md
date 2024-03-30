@@ -37,12 +37,6 @@ Figma툴 및 3D툴
 
 ### [👉 Devfolio API Endpoints 보러가기 👈](https://documenter.getpostman.com/view/14334640/TzJuBdik#15f68764-6186-4364-888f-65487d5713ac)
 
-![devfolio DB Model](static/devfolio-DB-Model.png)
-
-## 📡 서비스 구성도
-
-![](static/devfolio서비스-구성도.png)
-
 ## 🕹 프로젝트 주요 기능
 
 ### 전체 프로젝트 인기 / 최신 조회
