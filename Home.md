@@ -5,7 +5,7 @@
 
 - 고가치 포트폴리오(High-Value)로 재빌딩해 기업화시켜 사회적 가치(Impact Profit Social) 창출 가능.
 
-- 선순환 생태계를 만드는 'Portfolio Defi platform'
+- 선순환 개발 > 투자 생태계를 확장하는 'Portfolio Defi Platform'
 
 ![Nomad.Fi 커버 사진](static/do.png)
 
@@ -14,7 +14,8 @@
 - 여러사람에게 포트폴리오를 공유하기전 NFT로 저작권 보장.
 - 깃허브 소스 링크 및 압축 파일로 NFT가능 
 - 포트폴리오의 '가치'를 보고 멀티체인으로 투자가능
-- 스스로 정한 목표시드에 도달한 사람은 해당 포트폴리오를 토큰화해 투자했던 % 만큼 가지게합니다. (이자 배당 = Week / Month / Year)    
+- 스스로 정한 목표시드에 도달한 사람은 해당 포트폴리오를 토큰화해 투자했던 % 만큼 가지게합니다. 
+<br> (이자 배당 = Week / Month / Year)    
 
 ## 🔥 프로젝트 목표( Blockchain_ Mutually beneficial_ Target: Developer, CEO, )
 
