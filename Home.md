@@ -1,9 +1,9 @@
 # Nomad.Fi
 **버려지는 개발 프로젝트, 포트폴리오의 재변신! 노마드 개발자들, 창업자들 모여라!** <br>
 
-- 포트폴리오NFT화 하여 "Proof of Value"를 증명하고, 클라우드 펀딩(Crowdfunding)받는 플랫폼.
+- 포트폴리오NFT화 하여 "Proof of Value"를 증명하고, 거래로 유동성을 일으켜 고가치를 창출하는 플랫폼. (클라우드 펀딩(Crowdfunding)플랫폼)
 
-- 고가치 프로젝트(High-Value)로 재빌딩해 사회적 가치(Impact Profit Social) 창출 가능.
+- 고가치 포트폴리오(High-Value)로 재빌딩해 기업화시켜 사회적 가치(Impact Profit Social) 창출 가능.
 
 - 선순환 생태계를 만드는 'Portfolio Defi platform'
 
@@ -11,18 +11,18 @@
 
 ## 🐣 기획 의도
 
-- 여러사람에게 프로젝트를 공유하기전 NFT로 저작권 보장.
-- 깃허브 소스 링크 및 압축파일로 NFT가능 
-- 프로젝트만의 '가치'를 보고 멀티체인으로 투자가능
-- 스스로 정한 목표시드에 도달한 사람은 해당 프로젝트를 토큰화해 투자했던 % 만큼 가지게합니다.(이자 배당)    
+- 여러사람에게 포트폴리오를 공유하기전 NFT로 저작권 보장.
+- 깃허브 소스 링크 및 압축 파일로 NFT가능 
+- 포트폴리오의 '가치'를 보고 멀티체인으로 투자가능
+- 스스로 정한 목표시드에 도달한 사람은 해당 포트폴리오를 토큰화해 투자했던 % 만큼 가지게합니다. (이자 배당 = Week / Month / Year)    
 
-## 🔥 프로젝트 목표
+## 🔥 프로젝트 목표( Blockchain_ Mutually beneficial_ Target: Developer, CEO, )
 
-- Web3 Dapp, NEAR or MultiChain Wallet Connect, User Portfolio NFT Minting, Crowdfunding 
+- Web3 Dapp, NEAR or MultiChain Wallet Connect, User Portfolio NFT Minting, Crowdfunding Hedge System
 
 ## 🌈 UI 디자인
 
-Figma 디자인 툴을 이용하여 프로젝트의 디자인 시안을 제작했습니다.
+Figma툴 및 3D툴
 
 ![devfolio 테스크탑 디자인 시안](static/figma데스크탑-시안.png)
 ![devfolio 모바일 디자인 시안](static/devfolio모바일-시안.png)
